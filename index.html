@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>devjobs</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+</head>
+
+<body>
+  <header>
+    <div class="header-inner">
+      <img src="assets/desktop/logo.svg" alt="devjobs" class="logo" />
+      <div class="theme-toggle">
+        <i class="fas fa-sun"></i>
+        <input type="checkbox" class="checkbox" id="chk" />
+        <label class="label" for="chk">
+          <div class="ball"></div>
+        </label>
+        <i class="fas fa-moon"></i>
+      </div>
+    </div>
+  </header>
+
+  <div class="search-bar">
+    <div class="search-group search-title">
+      <img src="assets/desktop/icon-search.svg" alt="" />
+      <input type="text" id="searchTitle" placeholder="Filter by title, companies, expertise..." />
+    </div>
+    <div class="divider"></div>
+    <div class="search-group search-location">
+      <img src="assets/desktop/icon-location.svg" alt="" />
+      <input type="text" id="searchLocation" placeholder="Filter by location..." />
+    </div>
+    <div class="divider"></div>
+    <div class="search-group search-fulltime">
+      <label class="fulltime-label">
+        <input type="checkbox" id="fullTimeOnly" />
+        <span class="custom-checkbox"></span>
+        <span class="fulltime-text">Full Time Only</span>
+      </label>
+      <button id="searchBtn" class="btn-search">Search</button>
+    </div>
+  </div>
+
+  <main>
+    <div class="jobs-grid" id="jobsGrid"></div>
+    <div class="load-more-wrap">
+      <button id="loadMoreBtn" class="btn-load-more">Load More</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
